@@ -3,17 +3,79 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto">
     <title>Odin Recipes</title>
 </head>
 <body>
-    <h1>Odin Recipes</h1>
-    <ul>
-        <li><a href="./recipes/lasagna.html">Lasagna</a></li>
-        <li><a href="./recipes/profiterole.html">Profiterole</a></li>
-        <li><a href="./recipes/mexican-chile-rellenos.html">Mexican Chile Rellenos</a></li>
-        
-    </ul>
+    <div class="header">
+        <div class="header__logo">
+            <h1>Odin Recipes</h1>
+        </div>
+        <div class="header__nav">
+            <h2 class="nav__item">Home</h2>
+            <h2 class="nav__item">Recipes</h2>
+            <h2 class="nav__item">About</h2>
+        </div>
+    </div>
+
+    <div class="hero">
+        <div class="hero__left">
+            <h3 class="hero__text--primary">Learn all types of cooking</h3>
+            <p class="hero__text--secondary">This recipe platform is built around the idea that good food doesn’t<br> have to be complicated. Each recipe is carefully organized with easy<br> instructions, helpful tips, and ingredients you can actually find. From<br> quick weekday meals to comforting favorites, you’ll find inspiration to<br> cook confidently at home.</p>
+            <button class="hero__button">Sign up</button>
+        </div>
+        <div class="hero__right">
+            <img class="hero__image" src="./images/hero-image.jpg" alt="orange ginger and other food and other food and cooking items aligned together on a white marble top">
+        </div>
+    </div>
+
+    <div class="newrecipes">
+        <h3 class="newrecipes__heading">Our newly added recipes</h3>
+        <div class="newrecipes__container">
+            <a>
+                <div class="newrecipes__item">
+                    <img class="newrecipes__image" src="./images/mint-chocolate-chip-cookies.webp" alt="image of Mint Chocolate Chip Cookies">
+                    <p class="newrecipes__description">Mint Chocolate Chip Cookies</p>
+                </div>
+            </a>
+            <a>
+                <div class="newrecipes__item">
+                    <img class="newrecipes__image" src="./images/spaghetti-napolitan.webp" alt="image of Spaghetti Napolitan">
+                    <p class="newrecipes__description">Spaghetti Napolitan</p>
+                </div>
+            </a>
+            <a>
+                <div class="newrecipes__item">
+                    <img class="newrecipes__image" src="./images/blackberry-fool.webp" alt="image of Blackberry Fool">
+                    <p class="newrecipes__description">Blackberry Fool</p>
+                </div>
+            </a>
+            <a>
+                <div class="newrecipes__item">
+                    <img class="newrecipes__image" src="./images/Honey-mustard-salmon.webp" alt="image of Honey Mustard Salmon">
+                    <p class="newrecipes__description">Honey Mustard Salmon</p>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <div class="quote">
+        <p class="quote__sentence"><em>When you acknowledge, as you must, that there is no such thing as perfect food, only the idea of it, then the real purpose of striving toward perfection becomes clear: to make people happy, that is what cooking is all about.</em></p>
+        <p class="quote__chef"><strong>Thomas Keller</strong></p>
+    </div>
+
+    <div class="action">
+        <div class="action__text">
+            <p class="action__heading"><strong>Sign up now!</strong></p>
+            <p class="action__description">Want to share your own recipes? Click the button right over there!</p>
+        </div>
+        <button class="action__button">Sign up</button>
+    </div>
     
+    <div class="footer">
+        <p class="footer__copyright">Copyright &#169 The Odin Project 2021</p>
+    </div>
     
 </body>
 </html>
